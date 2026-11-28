@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="Discover premium vehicles, exceptional automotive services and a better way to drive with DRIVEHAUS.">
+  <title>DRIVEHAUS® | Beyond The Drive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <p>DRIVE DIFFERENT. LIVE DIFFERENT. EXPERIENCE DRIVEHAUS.</p>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">DRIVE<span>HAUS</span><sup>®</sup></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="navigation">
+      <a href="#home">Home</a>
+      <a href="#inventory">Inventory</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#inventory" class="header-btn">Explore Vehicles <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="live-dot"></span>
+          THE NEW STANDARD IN AUTOMOTIVE
+        </div>
+
+        <h1>MORE THAN A DRIVE.<br><span>IT'S AN EXPERIENCE.</span></h1>
+
+        <p>
+          Discover exceptional vehicles, premium automotive services
+          and a smarter way to experience the road ahead.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#inventory" class="btn-primary">Explore Inventory ↗</a>
+          <a href="#contact" class="btn-outline">Talk to an Expert</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>150+</strong><span>Vehicles</span></div>
+          <div><strong>12+</strong><span>Years Experience</span></div>
+          <div><strong>98%</strong><span>Client Satisfaction</span></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 — DISCOVER YOUR NEXT DRIVE</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>PREMIUM SELECTION</span>
+      <span>✓ VERIFIED VEHICLES</span>
+      <span>EXCEPTIONAL SERVICE</span>
+      <span>DRIVING CONFIDENCE</span>
+    </section>
+
+    <section class="section inventory" id="inventory">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CURATED FOR YOU</span>
+          <h2>Find your <span>next drive.</span></h2>
+          <p>Explore a collection of vehicles selected for performance, comfort and style.</p>
+        </div>
+        <a href="#inventory-grid" class="text-link">View all vehicles ↗</a>
+      </div>
+
+      <div class="inventory-tools">
+        <input id="searchInput" type="search" placeholder="Search make or model...">
+
+        <select id="brandFilter">
+          <option value="all">All Brands</option>
+          <option value="Mercedes-Benz">Mercedes-Benz</option>
+          <option value="BMW">BMW</option>
+          <option value="Porsche">Porsche</option>
+          <option value="Toyota">Toyota</option>
+        </select>
+
+        <select id="priceFilter">
+          <option value="all">Any Price</option>
+          <option value="50000">Under $50,000</option>
+          <option value="100000">Under $100,000</option>
+          <option value="150000">Under $150,000</option>
+        </select>
+      </div>
+
+      <div class="car-grid" id="inventory-grid"></div>
+    </section>
+
+    <section class="experience" id="about">
+      <div class="experience-image"></div>
+      <div class="experience-content">
+        <span class="eyebrow">THE DRIVEHAUS DIFFERENCE</span>
+        <h2>We don't just move cars. <span>We move expectations.</span></h2>
+        <p>
+          From your first enquiry to the moment you take the wheel,
+          our commitment is to deliver an automotive experience
+          built around transparency, quality and confidence.
+        </p>
+        <a href="#contact" class="btn-primary">Discover Our Story ↗</a>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">BEYOND THE SHOWROOM</span>
+          <h2>Everything your vehicle <span>deserves.</span></h2>
+        </div>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span>01 / SALES</span>
+          <div class="service-icon">↗</div>
+          <h3>Vehicle Sales</h3>
+          <p>Discover exceptional new and pre-owned vehicles tailored to your lifestyle.</p>
+          <a href="#inventory">Explore vehicles →</a>
+        </article>
+
+        <article class="service-card">
+          <span>02 / MAINTENANCE</span>
+          <div class="service-icon">⚙</div>
+          <h3>Auto Maintenance</h3>
+          <p>Professional servicing and maintenance designed to keep you moving.</p>
+          <a href="#contact">Book a service →</a>
+        </article>
+
+        <article class="service-card">
+          <span>03 / FINANCE</span>
+          <div class="service-icon">◇</div>
+          <h3>Auto Financing</h3>
+          <p>Explore flexible financing enquiries and find a purchasing option that works.</p>
+          <a href="#contact">Explore financing →</a>
+        </article>
+
+        <article class="service-card">
+          <span>04 / TRADE-IN</span>
+          <div class="service-icon">⇄</div>
+          <h3>Trade-In Services</h3>
+          <p>Thinking about an upgrade? Tell us about your current vehicle.</p>
+          <a href="#contact">Request valuation →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="lead-section" id="contact">
+      <div class="lead-content">
+        <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h2>Let's get you <span>behind the wheel.</span></h2>
+        <p>Tell us what you're looking for. Our automotive team will help you find the right direction.</p>
+      </div>
+
+      <form class="lead-form" id="leadForm">
+        <h3>Let's start a conversation.</h3>
+
+        <label for="leadName">Full name</label>
+        <input id="leadName" name="name" placeholder="Your name" required>
+
+        <label for="leadEmail">Email address</label>
+        <input id="leadEmail" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="leadPhone">Phone number</label>
+        <input id="leadPhone" name="phone" type="tel" placeholder="Your phone number" required>
+
+        <label for="leadInterest">I'm interested in</label>
+        <select id="leadInterest" name="interest" required>
+          <option value="">Choose an option</option>
+          <option>Buying a vehicle</option>
+          <option>Booking a test drive</option>
+          <option>Automotive maintenance</option>
+          <option>Vehicle financing</option>
+          <option>Vehicle trade-in</option>
+        </select>
+
+        <label for="leadMessage">Tell us more</label>
+        <textarea id="leadMessage" name="message" placeholder="What are you looking for?"></textarea>
+
+        <button type="submit" class="btn-primary submit-btn">Send My Enquiry ↗</button>
+        <p class="form-note" id="formMessage">Your information is used to respond to your enquiry.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">DRIVE<span>HAUS</span><sup>®</sup></a>
+    <p>Beyond the drive. Beyond expectations.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#inventory">Inventory</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <small>© 2026 DRIVEHAUS®. Demo dealership concept.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
